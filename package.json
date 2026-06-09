@@ -1,0 +1,33 @@
+{
+  "name": "autobuild-console-clean-room",
+  "version": "0.1.0",
+  "description": "Clean-room public TypeScript web app demonstrating a synthetic self-building software workflow.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "clean-room",
+    "synthetic-data",
+    "software-agents",
+    "workflow",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "vitest": "latest"
+  }
+}
